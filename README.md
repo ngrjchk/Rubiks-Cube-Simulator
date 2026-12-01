@@ -11,7 +11,7 @@ A program written in Python for 2D/unwrapped-cube type simulation of the classic
 2. Navigate to the project folder.
 3. Ensure Python is installed.
 4. Install the required packages by running `pip install -r requirements.txt`
-1. Open the provided notebooks to explore simulation and solving techniques.
+1. Open the provided notebooks to explore the simulation program.
 
 ## Usage
 - Use `./src/cube_simulator_full.py` or `./src/Interactive_Simulator_and_Solver.ipynb` to test the simulator.
